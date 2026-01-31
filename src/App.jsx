@@ -53,7 +53,7 @@ export default function FusionFabrik() {
         { name: "Jeans", img: "image copy 2.png", color: "#e0e7ff", page: "jeans" },
         { name: "Sneakers", img: "image copy.png", color: "#fbcfe8", page: "sneakers" },
         { name: "Accessories", img: "image copy 4.png", color: "#fef3c7", page: "accessories" },
-        { name: "Women", img: "image copy 5.png", color: "#fdf2f8", page: "women" }
+        { name: "Women Clothes", img: "image copy 5.png", color: "#fdf2f8", page: "women clothes" }
     ];
 
     const fandoms = [
